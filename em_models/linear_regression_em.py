@@ -49,7 +49,7 @@ class LinearRegressionEM(UpdatingEM):
     prediction = np.matmul(np.transpose(x), self.theta_arr[index]) + self.b_arr[index]
     return prediction
 
-  def lr_predict_progressive(self, x, x_new, y, dates, dates_scale, prediction_coefficients):
+  def lr_predict_progressive(self, x, x_new, y, prediction_coefficients):
     prediction_size = y.shape[0]
     predictions_centroids = []
     predictions = np.zeros(prediction_size)
